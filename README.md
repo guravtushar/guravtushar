@@ -1,6 +1,6 @@
 <!-- ════════════════════════  HERO  ════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:2563EB,100:06B6D4&height=260&section=header&text=Hi,%20I'm%20Tushar%20%F0%9F%91%8B&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Solving%20problems,%20one%20system%20at%20a%20time&descAlignY=56&descSize=20&animation=twinkling" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:2563EB,100:06B6D4&height=260&section=header&text=Hi,%20I'm%20Tushar%20%F0%9F%91%8B&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Learning,%20building,%20and%20debugging%20along%20the%20way&descAlignY=56&descSize=20&animation=twinkling" alt="header"/>
 </p>
 
 <p align="center">
