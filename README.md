@@ -1,11 +1,11 @@
 <!-- ════════════════════════  HERO  ════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Tushar%20Gurav&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Designing%20systems%20one%20pattern%20at%20a%20time&descAlignY=58&descSize=18&animation=fadeIn" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:2563EB,100:06B6D4&height=260&section=header&text=Hi,%20I'm%20Tushar%20%F0%9F%91%8B&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Solving%20problems,%20one%20system%20at%20a%20time&descAlignY=56&descSize=20&animation=twinkling" alt="header"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/guravtushar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Senior+Software+Engineer;Problem+Solving;Distributed+Systems;System+Design" alt="typing"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=620&lines=Senior+Software+Engineer;Problem+Solving;Distributed+Systems;System+Design" alt="typing"/>
   </a>
 </p>
 
@@ -44,5 +44,5 @@ A few things I keep in mind when designing systems:
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:7F00FF&height=120&section=footer" alt="footer"/>
 </p>
