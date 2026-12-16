@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/guravtushar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Senior+Software+Engineer+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;I+love+solving+problems+%F0%9F%A7%A9;Scalable+%E2%80%A2+Distributed+Systems;System+Design+%E2%80%A2+Low-Level+Design" alt="typing"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Senior+Software+Engineer;Problem+Solving;Distributed+Systems;System+Design" alt="typing"/>
   </a>
 </p>
 
@@ -17,32 +17,16 @@
 
 ---
 
-## 🚀 About me
+## 👋 About me
 
-```java
-public class Tushar extends SeniorSoftwareEngineer implements ProblemSolver {
+Senior Software Engineer. I enjoy solving problems and working on scalable, distributed systems.
 
-    String[] loves      = { "Hard problems", "Scalable systems", "Distributed systems" };
-    String[] thinksIn   = { "Trade-offs", "Failure modes", "Bottlenecks" };
-    String   motto      = "Make it work, make it right, make it scale.";
+A few things I keep in mind when designing systems:
 
-    @Override
-    public String solve(Problem p) {
-        return understand(p).thenSimplify().thenDesign().thenShip();
-    }
-}
-```
-
-I'm a **Senior Software Engineer** who loves solving problems, from a tricky algorithm to a system that has to serve millions of requests without breaking a sweat. I enjoy building **scalable, distributed systems** and turning messy requirements into clean, reliable designs.
-
-### 🧭 Things I believe about system design
-
-- ⚖️ **Everything is a trade-off.** Consistency vs. availability, latency vs. throughput, simplicity vs. flexibility. A good design picks one on purpose.
-- 💥 **Design for failure.** Networks partition, nodes die, and retries duplicate. Idempotency, timeouts and backpressure aren't optional.
-- 📈 **Scale horizontally, think in bottlenecks.** Find the hot path, then cache, shard, or queue it.
-- 🧱 **Boring tech wins.** Proven building blocks beat clever ones at 3 AM.
-- 🔭 **You can't fix what you can't see.** Metrics, logs and traces belong in the design.
-- 🧩 **Good low-level design scales too.** Clean abstractions make distributed systems easier to reason about.
+- Every choice is a trade-off.
+- Things will fail, so plan for it.
+- Simple and proven usually beats clever.
+- If you can't measure it, you can't improve it.
 
 ---
 
