@@ -12,7 +12,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=guravtushar&label=Profile%20views&color=0e75b6&style=flat" alt="views"/>
   <a href="https://github.com/guravtushar?tab=followers"><img src="https://img.shields.io/github/followers/guravtushar?label=Followers&style=flat&color=38bdf8" alt="followers"/></a>
-  <a href="https://github.com/guravtushar/DesignPatterns"><img src="https://img.shields.io/badge/Currently%20building-LLD%20Library-success?style=flat" alt="building"/></a>
 </p>
 
 ---
