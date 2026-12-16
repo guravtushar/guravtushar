@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/guravtushar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Software+Engineer+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;Low-Level+Design+%E2%80%A2+Design+Patterns;Java+%E2%80%A2+C%2B%2B+%E2%80%A2+Problem+Solving;Turning+requirements+into+clean+classes+%E2%9C%A8" alt="typing"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Senior+Software+Engineer+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;I+love+solving+problems+%F0%9F%A7%A9;Scalable+%E2%80%A2+Distributed+Systems;System+Design+%E2%80%A2+Low-Level+Design" alt="typing"/>
   </a>
 </p>
 
@@ -20,24 +20,29 @@
 ## 🚀 About me
 
 ```java
-public class Tushar extends SoftwareEngineer implements Learner {
+public class Tushar extends SeniorSoftwareEngineer implements ProblemSolver {
 
-    String   focus      = "Low-Level Design & Design Patterns";
-    String[] languages  = { "Java", "C++" };
-    String[] interests  = { "System Design", "DSA", "Clean Architecture", "Concurrency" };
-    String   motto      = "Make it work, make it right, make it readable.";
+    String[] loves      = { "Hard problems", "Scalable systems", "Distributed systems" };
+    String[] thinksIn   = { "Trade-offs", "Failure modes", "Bottlenecks" };
+    String   motto      = "Make it work, make it right, make it scale.";
 
     @Override
-    public String currentlyDoing() {
-        return "Building real-world LLD case studies with UML in DesignPatterns";
+    public String solve(Problem p) {
+        return understand(p).thenSimplify().thenDesign().thenShip();
     }
 }
 ```
 
-- 🧩 I like taking a fuzzy problem — *a parking lot, an elevator, a leaderboard* — and turning it into a clean set of classes.
-- 📐 Every design I build comes with a **UML diagram**, because a picture beats 300 lines of code.
-- 🧠 I keep my DSA sharp with **LeetCode** and the **C++ STL**.
-- 💬 Ask me about **SOLID, GoF patterns, LLD interviews**, or why `Singleton` is usually a trap.
+I'm a **Senior Software Engineer** who loves solving problems, from a tricky algorithm to a system that has to serve millions of requests without breaking a sweat. I enjoy building **scalable, distributed systems** and turning messy requirements into clean, reliable designs.
+
+### 🧭 Things I believe about system design
+
+- ⚖️ **Everything is a trade-off.** Consistency vs. availability, latency vs. throughput, simplicity vs. flexibility. A good design picks one on purpose.
+- 💥 **Design for failure.** Networks partition, nodes die, and retries duplicate. Idempotency, timeouts and backpressure aren't optional.
+- 📈 **Scale horizontally, think in bottlenecks.** Find the hot path, then cache, shard, or queue it.
+- 🧱 **Boring tech wins.** Proven building blocks beat clever ones at 3 AM.
+- 🔭 **You can't fix what you can't see.** Metrics, logs and traces belong in the design.
+- 🧩 **Good low-level design scales too.** Clean abstractions make distributed systems easier to reason about.
 
 ---
 
