@@ -39,10 +39,5 @@ A few things I keep in mind when designing systems:
 ---
 
 <p align="center">
-  <i>"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."</i><br/>
-  <b>Martin Fowler</b>
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:7F00FF&height=120&section=footer" alt="footer"/>
 </p>
